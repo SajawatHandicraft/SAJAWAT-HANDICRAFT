@@ -222,3 +222,31 @@ footer p {
     padding: 65px 7%;
   }
 }
+
+/* Mobile Navigation */
+.menu-toggle {
+  display: none;
+  background: #4A3026;
+  color: #F5F0E8;
+  border: none;
+  padding: 8px 14px;
+  font-size: 24px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+@media (max-width: 768px) {
+  .menu-toggle {
+    display: block;
+  }
+
+  nav {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+  }
+
+  nav.active {
+    display: flex;
+  }
+}
